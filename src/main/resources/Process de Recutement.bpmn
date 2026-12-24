@@ -2058,7 +2058,7 @@
       <bpmn2:dataInputAssociation id="_6UNCVOjAEfGmy4ag7pNueA">
         <bpmn2:targetRef>ExaminerDemande_GroupIdInputX</bpmn2:targetRef>
         <bpmn2:assignment id="_6UNCVejAEfGmy4ag7pNueA">
-          <bpmn2:from xsi:type="bpmn2:tFormalExpression" id="_6UNCVujAEfGmy4ag7pNueA"><![CDATA[Direction_RH]]></bpmn2:from>
+          <bpmn2:from xsi:type="bpmn2:tFormalExpression" id="_6UNCVujAEfGmy4ag7pNueA"><![CDATA[Directeur]]></bpmn2:from>
           <bpmn2:to xsi:type="bpmn2:tFormalExpression" id="_6UNCV-jAEfGmy4ag7pNueA">ExaminerDemande_GroupIdInputX</bpmn2:to>
         </bpmn2:assignment>
       </bpmn2:dataInputAssociation>
